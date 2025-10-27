@@ -1,0 +1,9 @@
+﻿{
+    "version":  "0.1.0",
+    "name":  "@ldesign/themes",
+    "types":  "dist/index.d.ts",
+    "description":  "Theme system for ldesign",
+    "author":  "poly1603",
+    "license":  "MIT",
+    "main":  "dist/index.js"
+}
